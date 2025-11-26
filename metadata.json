@@ -1,0 +1,5 @@
+{
+  "name": "Relativistic Solar System",
+  "description": "A physically accurate solar system simulation visualizing gravitational spacetime distortion using General Relativity concepts. Features real orbital mechanics, interactive time controls, and dynamic camera handling.",
+  "requestFramePermissions": []
+}
